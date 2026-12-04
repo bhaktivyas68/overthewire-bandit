@@ -48,3 +48,45 @@ Connect to the Bandit server using SSH and retrieve the information required to 
 This level introduced me to remote access through SSH and basic Linux terminal interaction. It established the foundation for using command-line tools to investigate files and solve subsequent challenges.
 
 **Status:** Completed
+
+---
+
+## Level 1 → 2: Handling Filenames Beginning with a Hyphen
+
+### 1. Challenge Objective
+Read the contents of a file whose filename consists of a single hyphen (`-`).
+
+### 2. Approach
+- Inspected the contents of the home directory.
+- Identified the unusual filename `-`.
+- Investigated why a normal `cat` command did not behave as expected.
+- Learned how to reference filenames that begin with special characters.
+
+### 3. Commands and Concepts
+
+| Command | Purpose |
+|---|---|
+| `ls` | Lists files and directories |
+| `cat ./-` | Reads a file named `-` using its relative path |
+| `cat -- -` | Uses `--` to indicate that subsequent arguments are not command options |
+
+### 4. Key Concepts Learned
+
+**Why is `-` unusual?**
+
+Many Linux commands interpret arguments beginning with `-` as options or flags.
+
+For example, `cat -` has a special meaning: it reads from standard input rather than treating `-` as an ordinary filename.
+
+**Two ways to handle this:**
+
+- `./-` explicitly identifies the file in the current directory.
+- `--` tells the command that option processing has ended.
+
+### 5. Challenges Faced
+Initially, the filename looked like a command option rather than a normal file. Understanding how Linux interprets command-line arguments helped resolve the issue.
+
+### 6. Key Takeaways
+Linux filenames can contain special characters that create ambiguity when passed to commands. Understanding relative paths and the `--` option helps safely reference such files.
+
+**Status:** Completed
