@@ -20,8 +20,8 @@ The focus is on understanding concepts, solving challenges independently, and de
 | Metric | Progress |
 |---|---|
 | Total Levels | 34 (Level 0–33) |
-| Completed | 5 (Level 0 → 5) |
-| Currently Working On | Level 6 → 7 |
+| Completed | 13 (Level 0 → 12) |
+| Currently Working On | Level 13 → 14 |
 | Status | In Progress |
 
 Detailed notes and solutions will be documented level by level.
